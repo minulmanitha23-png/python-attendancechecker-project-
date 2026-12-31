@@ -3,5 +3,3 @@
  # Developer Name 
  Minul Manitha
  
- #Programming Language
- Python
